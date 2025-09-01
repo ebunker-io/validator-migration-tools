@@ -74,3 +74,11 @@ Check if the public keys in SSV Keyshare match the validator public key list:
 ```sh
 python3 compare_pubkeys_keyshare.py -v pubkeys.txt keyshares-17548xxxxx.json
 ```
+
+## License
+
+This project is licensed under the **MIT License** - see the [LICENSE](./LICENSE) file for details.
+
+---
+
+© 2025 Ebunker
